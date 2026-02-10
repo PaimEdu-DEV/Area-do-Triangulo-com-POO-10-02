@@ -1,0 +1,14 @@
+C:\Users\450174624\Documents\exemplospoo\obj\Debug\net8.0\exemplospoo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\450174624\Documents\exemplospoo\obj\Debug\net8.0\exemplospoo.AssemblyInfoInputs.cache
+C:\Users\450174624\Documents\exemplospoo\obj\Debug\net8.0\exemplospoo.AssemblyInfo.cs
+C:\Users\450174624\Documents\exemplospoo\obj\Debug\net8.0\exemplospoo.csproj.CoreCompileInputs.cache
+C:\Users\450174624\Documents\exemplospoo\bin\Debug\net8.0\exemplospoo.exe
+C:\Users\450174624\Documents\exemplospoo\bin\Debug\net8.0\exemplospoo.deps.json
+C:\Users\450174624\Documents\exemplospoo\bin\Debug\net8.0\exemplospoo.runtimeconfig.json
+C:\Users\450174624\Documents\exemplospoo\bin\Debug\net8.0\exemplospoo.dll
+C:\Users\450174624\Documents\exemplospoo\bin\Debug\net8.0\exemplospoo.pdb
+C:\Users\450174624\Documents\exemplospoo\obj\Debug\net8.0\exemplospoo.dll
+C:\Users\450174624\Documents\exemplospoo\obj\Debug\net8.0\refint\exemplospoo.dll
+C:\Users\450174624\Documents\exemplospoo\obj\Debug\net8.0\exemplospoo.pdb
+C:\Users\450174624\Documents\exemplospoo\obj\Debug\net8.0\exemplospoo.genruntimeconfig.cache
+C:\Users\450174624\Documents\exemplospoo\obj\Debug\net8.0\ref\exemplospoo.dll
